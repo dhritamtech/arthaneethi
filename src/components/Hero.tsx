@@ -7,12 +7,12 @@ interface HeroProps {
 
 const Hero: React.FC<HeroProps> = ({ scrollToSection }) => {
   const services = [
-    { icon: Shield, name: 'Assurance', desc: 'Audit & Compliance' },
+    
     { icon: Calculator, name: 'Taxation', desc: 'Tax Advisory & Planning' },
     { icon: FileCheck, name: 'Compliance', desc: 'Regulatory Support' },
     { icon: TrendingUp, name: 'Transaction Advisory', desc: 'M&A & Valuations' },
     { icon: Building, name: 'Business Support', desc: 'Strategic Consulting' },
-    { icon: BarChart3, name: 'Market Intelligence', desc: 'Research & Analysis' }
+    
   ];
 
   return (

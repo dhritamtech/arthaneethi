@@ -27,25 +27,24 @@ const About: React.FC = () => {
 
   const team = [
     {
-      name: 'Rajesh Kumar',
-      position: 'Managing Partner',
-      qualification: 'CA, CPA',
-      experience: '20+ years',
-      expertise: 'Audit & Assurance'
+      name: 'Venkatesha V ',
+      position: 'Senior Consultant',
+      qualification: 'FCA, DISA',
+      experience: '10+ years',
+      expertise: 'Income Tax & Transaction Advisory'
     },
     {
-      name: 'Priya Sharma',
-      position: 'Senior Partner',
-      qualification: 'CA, CS',
-      experience: '15+ years',
-      expertise: 'Taxation & Compliance'
+      name: 'Shashank Desai',
+      position: 'Consultant',
+      qualification: 'ACA',
+      experience: '8+ years',
+      expertise: 'Startups & MSMEs'
     },
     {
-      name: 'Amit Patel',
-      position: 'Partner',
-      qualification: 'CA, CFA',
-      experience: '12+ years',
-      expertise: 'Transaction Advisory'
+      name: 'Akshay Parashar',
+      position: 'Consultant',
+      experience: '8+ years',
+      expertise: 'GST'
     }
   ];
 

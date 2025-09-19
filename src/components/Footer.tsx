@@ -10,14 +10,14 @@ const Footer: React.FC = () => {
     'Home',
     'About Us',
     'Services',
-    'Testimonials',
+    
     'Contact',
     'Privacy Policy',
     'Terms of Service'
   ];
 
   const services = [
-    'Assurance Services',
+    
     'Taxation',
     'Compliance',
     'Transaction Advisory',
@@ -109,16 +109,15 @@ const Footer: React.FC = () => {
                 <Mail size={18} className="text-blue-400 mr-3 mt-1" />
                 <div>
                   <p className="text-slate-300">info@arthaneethi.in</p>
-                  <p className="text-slate-300">info@arthaneethi.com</p>
+                  <p className="text-slate-300"></p>
                 </div>
               </div>
               <div className="flex items-start">
                 <MapPin size={18} className="text-blue-400 mr-3 mt-1" />
                 <div>
                   <p className="text-slate-300">
-                    123 Business District<br />
-                    Financial Center, Mumbai 400001<br />
-                    Maharashtra, India
+                    134/B, 4th Main Rd,<br /> 4th Block, Rajajinagar,<br />Bengaluru, Karnataka 560010
+                    
                   </p>
                 </div>
               </div>

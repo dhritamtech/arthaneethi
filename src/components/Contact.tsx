@@ -13,7 +13,7 @@ const Contact: React.FC = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const services = [
-    'Assurance Services',
+    
     'Taxation',
     'Compliance',
     'Transaction Advisory',
@@ -89,7 +89,7 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="font-semibold text-slate-900 mb-1">Email</h4>
                   <p className="text-slate-600">info@arthaneethi.in</p>
-                  <p className="text-slate-600">info@arthaneethi.com</p>
+                  <p className="text-slate-600"></p>
                 </div>
               </div>
               
@@ -100,9 +100,7 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="font-semibold text-slate-900 mb-1">Office</h4>
                   <p className="text-slate-600">
-                    123 Business District<br />
-                    Financial Center, Mumbai 400001<br />
-                    Maharashtra, India
+                    134/B, 4th Main Rd,<br /> 4th Block, Rajajinagar,<br />Bengaluru, Karnataka 560010
                   </p>
                 </div>
               </div>
@@ -114,8 +112,8 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="font-semibold text-slate-900 mb-1">Business Hours</h4>
                   <p className="text-slate-600">
-                    Monday - Friday: 9:00 AM - 6:00 PM<br />
-                    Saturday: 9:00 AM - 2:00 PM<br />
+                    Monday - Saturday: 9:00 AM - 6:00 PM<br />
+                    
                     Sunday: Closed
                   </p>
                 </div>
@@ -123,17 +121,7 @@ const Contact: React.FC = () => {
             </div>
 
             {/* Quick CTA */}
-            <div className="bg-white rounded-xl p-6 shadow-md">
-              <h4 className="text-lg font-semibold text-slate-900 mb-3">
-                Schedule a Free Consultation
-              </h4>
-              <p className="text-slate-600 mb-4">
-                Book a 30-minute consultation to discuss your financial needs and explore how we can help.
-              </p>
-              <button className="w-full bg-blue-700 text-white py-3 px-6 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium">
-                Book Now
-              </button>
-            </div>
+            
           </div>
 
           {/* Contact Form */}

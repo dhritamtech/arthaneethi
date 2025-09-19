@@ -7,7 +7,7 @@ const Services: React.FC = () => {
   const services = [
     {
       icon: Shield,
-      title: 'Assurance Services',
+      title: 'Statutory Audit',
       subtitle: 'Comprehensive audit and assurance solutions',
       description: 'We provide independent verification and validation of your financial information through comprehensive audit services that ensure accuracy, compliance, and transparency.',
       offerings: [
