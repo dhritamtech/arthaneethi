@@ -70,13 +70,13 @@ const About: React.FC = () => {
                 Our Journey
               </h3>
               <p className="text-slate-700 leading-relaxed mb-6">
-                Founded with a vision to democratize access to high-quality financial advisory services, 
+                Founded with a vision to democratize access to high-quality Advisory services, 
                 Arthaneethi has grown from a small practice to a comprehensive financial services firm. 
                 Our journey has been marked by continuous learning, adaptation, and an unwavering 
                 commitment to our clients' success.
               </p>
               <p className="text-slate-700 leading-relaxed mb-6">
-                We believe that financial advisory is not just about numbers – it's about understanding 
+                We believe that Advisory is not just about numbers – it's about understanding 
                 your aspirations, challenges, and goals. This philosophy drives everything we do, from 
                 the initial consultation to long-term strategic partnerships.
               </p>

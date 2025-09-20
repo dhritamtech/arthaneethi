@@ -5,26 +5,7 @@ const Services: React.FC = () => {
   const [activeService, setActiveService] = useState(0);
 
   const services = [
-    {
-      icon: Shield,
-      title: 'Statutory Audit',
-      subtitle: 'Comprehensive audit and assurance solutions',
-      description: 'We provide independent verification and validation of your financial information through comprehensive audit services that ensure accuracy, compliance, and transparency.',
-      offerings: [
-        'Statutory Audit',
-        'Tax Audit',
-        'IFRS/Ind-AS Reporting',
-        'Internal Controls Review',
-        'Management Audit',
-        'Forensic Audit'
-      ],
-      benefits: [
-        'Enhanced credibility with stakeholders',
-        'Risk identification and mitigation',
-        'Regulatory compliance assurance',
-        'Improved financial controls'
-      ]
-    },
+   
     {
       icon: Calculator,
       title: 'Taxation',
@@ -105,26 +86,7 @@ const Services: React.FC = () => {
         'Growth acceleration'
       ]
     },
-    {
-      icon: BarChart3,
-      title: 'Market Intelligence',
-      subtitle: 'Research, analysis, and business insights',
-      description: 'We provide comprehensive market intelligence and research services to help you make informed business decisions and identify new opportunities.',
-      offerings: [
-        'Industry Analysis',
-        'Feasibility Studies',
-        'Distribution Management',
-        'Socio-Economic Studies',
-        'Business Delegations',
-        'Investment Promotion'
-      ],
-      benefits: [
-        'Informed decision making',
-        'Market opportunity identification',
-        'Competitive advantage',
-        'Strategic positioning'
-      ]
-    }
+    
   ];
 
   return (
@@ -136,7 +98,7 @@ const Services: React.FC = () => {
             Comprehensive Financial Services
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            We offer a complete suite of financial advisory services designed to meet the diverse needs 
+            We offer a complete suite of Advisory services designed to meet the diverse needs 
             of businesses and individuals at every stage of their journey.
           </p>
         </div>

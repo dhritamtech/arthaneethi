@@ -26,18 +26,18 @@ const Hero: React.FC<HeroProps> = ({ scrollToSection }) => {
               <span className="text-blue-700"> Financial Excellence</span>
             </h1>
             <p className="text-xl text-slate-600 mb-8 leading-relaxed">
-              Arthaneethi delivers comprehensive financial advisory services with deep expertise, 
+              Arthaneethi delivers comprehensive Advisory services with deep expertise, 
               strategic insights, and unwavering commitment to your business success.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
-              <button
+              {/* <button
                 onClick={() => scrollToSection('contact')}
                 className="bg-blue-700 text-white px-8 py-4 rounded-lg hover:bg-blue-800 transition-all duration-200 font-medium text-lg flex items-center justify-center group"
               >
                 Book a Consultation
                 <ArrowRight size={20} className="ml-2 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </button> */}
               <button
                 onClick={() => scrollToSection('services')}
                 className="border-2 border-blue-700 text-blue-700 px-8 py-4 rounded-lg hover:bg-blue-700 hover:text-white transition-all duration-200 font-medium text-lg"

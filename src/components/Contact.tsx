@@ -18,7 +18,7 @@ const Contact: React.FC = () => {
     'Compliance',
     'Transaction Advisory',
     'Business Advisory',
-    'Market Intelligence',
+
     'General Inquiry'
   ];
 

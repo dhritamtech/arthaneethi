@@ -13,7 +13,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection, scrollToSection }) => {
     { id: 'home', label: 'Home' },
     { id: 'services', label: 'Services' },
     { id: 'about', label: 'About' },
-    { id: 'testimonials', label: 'Testimonials' },
+    // { id: 'testimonials', label: 'Testimonials' },
     { id: 'contact', label: 'Contact' }
   ];
 
@@ -38,7 +38,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection, scrollToSection }) => {
             </div>
           </div>
           <div className="hidden md:block text-slate-300">
-            Professional Financial Advisory Services
+            Professional Advisory Services
           </div>
         </div>
       </div>
@@ -50,11 +50,10 @@ const Header: React.FC<HeaderProps> = ({ activeSection, scrollToSection }) => {
             {/* Logo */}
             <div className="flex items-center">
               <div className="text-2xl font-bold text-blue-700">
-                Arthaneethi
+                Arthaneethi <br /> Advisors
               </div>
-              <div className="ml-2 text-sm text-slate-600 hidden sm:block">
-                Financial Advisory
-              </div>
+              
+            
             </div>
 
             {/* Desktop Navigation */}

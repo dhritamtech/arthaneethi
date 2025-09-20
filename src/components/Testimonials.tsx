@@ -33,14 +33,6 @@ const Testimonials: React.FC = () => {
       content: 'As an NRI, managing taxation was complex until I found Arthaneethi. Their expertise in NRI taxation and proactive planning have given me peace of mind and significant tax savings.',
       rating: 5,
       service: 'NRI Taxation'
-    },
-    {
-      name: 'Lakshmi Nair',
-      company: 'Nair Exports',
-      position: 'Director',
-      content: 'The market intelligence reports from Arthaneethi have been crucial for our expansion strategy. Their insights into industry trends and market opportunities have guided our investment decisions effectively.',
-      rating: 5,
-      service: 'Market Intelligence'
     }
   ];
 

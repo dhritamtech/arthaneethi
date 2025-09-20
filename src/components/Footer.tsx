@@ -22,7 +22,7 @@ const Footer: React.FC = () => {
     'Compliance',
     'Transaction Advisory',
     'Business Advisory',
-    'Market Intelligence'
+    
   ];
 
   return (
@@ -40,23 +40,13 @@ const Footer: React.FC = () => {
             </p>
             <div className="flex space-x-4">
               <a
-                href="#"
+                href="https://www.linkedin.com/company/arthaneethi-advisors-private-limited/"
+                target='_blank'
                 className="bg-slate-800 p-2 rounded-lg hover:bg-blue-700 transition-colors duration-200"
               >
                 <Linkedin size={20} />
               </a>
-              <a
-                href="#"
-                className="bg-slate-800 p-2 rounded-lg hover:bg-blue-700 transition-colors duration-200"
-              >
-                <Twitter size={20} />
-              </a>
-              <a
-                href="#"
-                className="bg-slate-800 p-2 rounded-lg hover:bg-blue-700 transition-colors duration-200"
-              >
-                <Facebook size={20} />
-              </a>
+              
             </div>
           </div>
 
@@ -116,7 +106,7 @@ const Footer: React.FC = () => {
                 <MapPin size={18} className="text-blue-400 mr-3 mt-1" />
                 <div>
                   <p className="text-slate-300">
-                    134/B, 4th Main Rd,<br /> 4th Block, Rajajinagar,<br />Bengaluru, Karnataka 560010
+                    134/B 2nd Floor, 4th Main Rd,<br /> 4th Block, Rajajinagar,<br />Bengaluru, Karnataka 560010
                     
                   </p>
                 </div>
@@ -129,7 +119,7 @@ const Footer: React.FC = () => {
         <div className="border-t border-slate-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-slate-400 text-sm mb-4 md:mb-0">
-              © 2024 Arthaneethi Financial Advisory. All rights reserved.
+              © 2025 Arthaneethi Advisors Private Limited. All rights reserved.
             </div>
             <div className="flex items-center space-x-6">
               <a
