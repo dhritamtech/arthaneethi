@@ -100,7 +100,7 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="font-semibold text-slate-900 mb-1">Office</h4>
                   <p className="text-slate-600">
-                    134/B, 4th Main Rd,<br /> 4th Block, Rajajinagar,<br />Bengaluru, Karnataka 560010
+                    134/B 2nd, 4th Main Rd,<br /> 4th Block, Rajajinagar,<br />Bengaluru, Karnataka 560010
                   </p>
                 </div>
               </div>

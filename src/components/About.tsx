@@ -26,20 +26,21 @@ const About: React.FC = () => {
   ];
 
   const team = [
-    {
-      name: 'Venkatesha V ',
-      position: 'Senior Consultant',
-      qualification: 'FCA, DISA',
-      experience: '10+ years',
-      expertise: 'Income Tax & Transaction Advisory'
-    },
-    {
-      name: 'Shashank Desai',
-      position: 'Consultant',
-      qualification: 'ACA',
-      experience: '8+ years',
-      expertise: 'Startups & MSMEs'
-    },
+    // {
+    //   name: 'Venkatesha V ',
+    //   position: 'Senior Consultant',
+    //   qualification: 'FCA, DISA',
+    //   experience: '10+ years',
+    //   expertise: 'Income Tax & Transaction Advisory'
+    // },
+    // {
+    //   name: 'Shashank Desai',
+    //   position: 'Consultant',
+    //   qualification: 'ACA',
+    //   experience: '8+ years',
+    //   expertise: 'Startups & MSMEs'
+    // },
+    {},
     {
       name: 'Akshay Parashar',
       position: 'Consultant',
@@ -145,9 +146,11 @@ const About: React.FC = () => {
           <div className="grid md:grid-cols-3 gap-8">
             {team.map((member, index) => (
               <div key={index} className="text-center">
-                <div className="bg-gradient-to-br from-blue-100 to-slate-100 w-32 h-32 rounded-full mx-auto mb-6 flex items-center justify-center">
-                  <Users size={48} className="text-blue-700" />
-                </div>
+                {(index > 0) && (
+                  <div className="bg-gradient-to-br from-blue-100 to-slate-100 w-32 h-32 rounded-full mx-auto mb-6 flex items-center justify-center">
+                    <Users size={48} className="text-blue-700" />
+                  </div>
+                )}
                 <h4 className="text-xl font-semibold text-slate-900 mb-2">
                   {member.name}
                 </h4>
